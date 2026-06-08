@@ -1,6 +1,6 @@
 # Classification Models and Performance Evaluation in Machine Learning
 
-## Overview
+# Overview
 
 This notebook provides a practical implementation of popular supervised machine learning classification algorithms and evaluation metrics using Python and Scikit-Learn.
 
@@ -8,7 +8,7 @@ The notebook demonstrates how different classification models perform on real-wo
 
 ---
 
-## Open in Google Colab
+# Open in Google Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1wQff84GWl5JSuveVyiTGYARDoU8jRDer?usp=sharing)
 
