@@ -14,9 +14,9 @@ The notebook demonstrates how different classification models perform on real-wo
 
 ---
 
-## Machine Learning Algorithms Implemented
+# Machine Learning Algorithms Implemented
 
-### Logistic Regression
+# Logistic Regression
 
 A linear classification algorithm commonly used for binary and multiclass classification problems.
 
