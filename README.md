@@ -20,15 +20,15 @@ The notebook demonstrates how different classification models perform on real-wo
 
 A linear classification algorithm commonly used for binary and multiclass classification problems.
 
-### Decision Tree Classifier
+## Decision Tree Classifier
 
 A tree-based model that makes decisions based on feature values and decision rules.
 
-### Support Vector Machine (SVM)
+## Support Vector Machine (SVM)
 
 A powerful classification algorithm that finds the optimal hyperplane to separate classes.
 
-### Random Forest Classifier
+## Random Forest Classifier
 
 An ensemble learning technique that combines multiple decision trees to improve prediction accuracy and reduce overfitting.
 
